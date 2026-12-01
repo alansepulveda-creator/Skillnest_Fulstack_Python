@@ -79,13 +79,11 @@ print("Me encanta comer {comida.upper()} e {comida.lower()}")
 
 # ejemplo: acuario
 
-letras = list("parangaricutirimicuaro")
+letras = ['p', 'a', 'r', 'a', 'n', 'g', 'a', 'r', 'i', 'c', 'u', 't', 'i', 'm', 'i', 'c', 'u', 'a', 'r', 'o']
 
-print(letras)
-
-palabra1 = letras[15] + letras[1] + letras[13] + letras[8] + letras[21]
-palabra2 = letras[15] + letras[8] + letras[2] + letras[1]
-palabra3 = letras[11] + letras[10]
-palabra4 = letras[13] + letras[8] + letras[21]
+palabra1 = letras[13] + letras[8]
+palabra2 = letras[5] + letras[1] + letras[11] + letras[19]
+palabra3 = letras[11] + letras[19] + letras[13] + letras[1]
+palabra4 = letras[1] + letras[5] + letras[10] + letras[1]
 
 print(palabra1, palabra2, palabra3, palabra4)
